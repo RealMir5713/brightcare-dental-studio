@@ -1,0 +1,20 @@
+   ▲ Next.js 15.2.4
+   - Local:        http://localhost:4173
+   - Network:      http://10.40.130.48:4173
+
+ ✓ Starting...
+ ✓ Ready in 10s
+ ○ Compiling / ...
+ ✓ Compiled / in 13s (821 modules)
+ GET / 200 in 346ms
+ ○ Compiling /services ...
+ ✓ Compiled /services in 698ms (832 modules)
+ GET /services 200 in 1041ms
+ GET / 200 in 417ms
+ GET /services 200 in 193ms
+ ✓ Compiled /doctors in 264ms (823 modules)
+ GET /doctors 200 in 759ms
+ ✓ Compiled /appointment in 404ms (841 modules)
+ GET /appointment 200 in 621ms
+ ✓ Compiled /contact in 224ms (845 modules)
+ GET /contact 200 in 531ms
